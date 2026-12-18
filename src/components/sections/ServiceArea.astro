@@ -12,50 +12,42 @@ import GoogleMap from "../elements/GoogleMap.astro";
 ---
 
 <section id="service-area">
-
-
-        <!-- <div id="service-area__image">
-            <div id="service-area__aspect-wrapper" class="fuzzy-load" style={`--background: url('${ServiceAreaImageFuzzy.src}')`}>
-                <Image src={ServiceAreaImage} alt="Service Area" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;" />
+    <div id="service-area__wrapper">
+        <div id="service-area__content">
+            <h2 id="service-area__title">Proudly Serving <span>the Wasatch Front</span></h2>
+            <p>From the bustling neighborhoods of Salt Lake City to the growing communities of Provo and Ogden, we provide premier pool and spa services across the entire Wasatch Front. We understand the unique demands that Utah’s climate places on your aquatic investments. Whether you need reliable routine pool cleaning in Sandy, pool opening in South Jordan, or equipment upgrades in Lehi, our expert technicians deliver unparalleled service.</p>
+            <Button class="wave request-form-trigger">Schedule Now</Button>
+            <div id="service-area__operating-hours">
+                <h3>Operating Hours</h3>
+                <span>{siteConfig.hoursOfOperation}</span> <span>{siteConfig.hoursOfOperationWeekend}</span>
             </div>
-        </div> -->
-
-        <div id="service-area__wrapper">
-            <div id="service-area__content">
-                <h2 id="service-area__title">Proudly Serving <span>the Wasatch Front</span></h2>
-                <p>From the bustling neighborhoods of Salt Lake City to the growing communities of Provo and Ogden, we provide premier pool and spa services across the entire Wasatch Front. We understand the unique demands that Utah’s climate places on your aquatic investments. Whether you need reliable routine pool cleaning in Sandy, pool opening in South Jordan, or equipment upgrades in Lehi, our expert technicians deliver unparalleled service.</p>
-                <Button class="wave request-form-trigger">Schedule Now</Button>
-                <div id="service-area__operating-hours">
-                    <h3>Operating Hours</h3>
-                    <span>{siteConfig.hoursOfOperation}</span> <span>{siteConfig.hoursOfOperationWeekend}</span>
-                </div>
-                <div class="wasatch-word-cloud">
-                    <span class="city-size-1">Salt Lake City</span>
-                    <span class="city-size-3">Sandy</span>
-                    <span class="city-size-2">Park City</span>
-                    <span class="city-size-4">Draper</span>
-                    <span class="city-size-2">Provo</span>
-                    <span class="city-size-3">South Jordan</span>
-                    <span class="city-size-1">Ogden</span>
-                    <span class="city-size-2">Heber City</span>
-                    <span class="city-size-4">West Jordan</span>
-                    <span class="city-size-3">Orem</span>
-                    <span class="city-size-2">Lehi</span>
-                    <span class="city-size-4">Bountiful</span>
-                    <span class="city-size-3">Layton</span>
-                    <span class="city-size-5">West Valley City</span>
-                    <span class="city-size-2">Alpine</span>
-                    <span class="city-size-4">Cottonwood Heights</span>
-                    <span class="city-size-5">Murray</span>
-                    <span class="city-size-4">Herriman</span>
-                    <span class="city-size-5">Clearfield</span>
-                    <span class="city-size-4">Riverton</span>
-                </div>
-            </div>
-            <div id="service-area__map">
-                <GoogleMap />
+            <div class="wasatch-word-cloud">
+                <span class="city-size-1">Salt Lake City</span>
+                <span class="city-size-3">Sandy</span>
+                <span class="city-size-2">Park City</span>
+                <span class="city-size-4">Draper</span>
+                <span class="city-size-2">Provo</span>
+                <span class="city-size-3">South Jordan</span>
+                <span class="city-size-1">Ogden</span>
+                <span class="city-size-2">Heber City</span>
+                <span class="city-size-4">West Jordan</span>
+                <span class="city-size-3">Orem</span>
+                <span class="city-size-2">Lehi</span>
+                <span class="city-size-4">Bountiful</span>
+                <span class="city-size-3">Layton</span>
+                <span class="city-size-5">West Valley City</span>
+                <span class="city-size-2">Alpine</span>
+                <span class="city-size-4">Cottonwood Heights</span>
+                <span class="city-size-5">Murray</span>
+                <span class="city-size-4">Herriman</span>
+                <span class="city-size-5">Clearfield</span>
+                <span class="city-size-4">Riverton</span>
             </div>
         </div>
+        <div id="service-area__map">
+            <GoogleMap />
+        </div>
+    </div>
 </section>
 
 <style is:global>

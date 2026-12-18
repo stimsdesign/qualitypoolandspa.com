@@ -12,7 +12,7 @@ export const siteConfig = {
     title: "Quality Pool & Spa",
     titleStinger: "Quality is Our Specialty",
     description: "Quality Pool and Spa is a leader in the premiere pool and spa industry across Salt Lake Valley & Park City.",
-    keywords: "Astro, Bootstrap, Starter, Template, Web Design",
+    keywords: "Quality Pool and Spa, pool service Salt Lake City, spa service Utah, pool cleaning, pool maintenance, pool opening, pool closing, pool winterization, hot tub repair, spa repair, pool equipment repair, pool heater repair, pool leak detection, pool remodeling, pool cover repair, pool inspections, water chemistry balancing, Wasatch Front, Park City, South Salt Lake",
     mission: "Quality Pool and Spa is a leader in the premiere pool and spa industry across Salt Lake Valley & Park City.",
     author: "STIMS Design",
     brand: "Quality Pool & Spa",
@@ -27,7 +27,7 @@ export const siteConfig = {
     postalCode: "84115",
     country: "USA",
     hoursOfOperation: "Mon-Fri: 9:00AM - 6:00PM",
-    hoursOfOperationWeekend: "Sat-Sun: 8:00AM - 4:00PM",
+    hoursOfOperationWeekend: "Sat-Sun: 8:00AM - 4:00PM (Scheduling Only)",
     ogImage: `${baseUrl}/ogimage.png`,
     socialLinks: [
         { name: 'Facebook', url: 'https://www.facebook.com/Qualitypoolandspaslc/', icon: FacebookIcon },
